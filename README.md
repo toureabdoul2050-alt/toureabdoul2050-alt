@@ -1,4 +1,4 @@
-## Hello, hi, I'm Ladji 👋
+## Hi, I'm Ladji
 
 I build AI agents and automation tools. Most of what I work on is about getting language models to do real, repeatable work: research, decisions, reporting, product listings.
 
