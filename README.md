@@ -19,7 +19,19 @@
 I believe the next generation of companies will be run by **humans + autonomous AI agents**.
 My goal: make AI agents capable of **launching, running and growing businesses on their own** — accessible to anyone, anywhere in the world.
 
-## 🤖 Featured projects
+## 🌌 Flagship project — AgentVerse
+
+<div align="center">
+
+**Watch a company run by six autonomous AI agents — live, in your browser.**
+CEO, Analyst, Marketer, Sales, Support and Engineer talk to each other, react to viral moments, market shocks and critical bugs, and grow the company in real time.
+
+[![Live demo](https://img.shields.io/badge/▶%20LIVE%20DEMO-Open%20AgentVerse-00D9FF?style=for-the-badge)](https://toureabdoul2050-alt.github.io/agentverse/)
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/toureabdoul2050-alt/agentverse)
+
+</div>
+
+## 🤖 More AI projects
 
 | Project | What it does |
 |---|---|
@@ -31,6 +43,7 @@ My goal: make AI agents capable of **launching, running and growing businesses o
 ## 🛠 Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
