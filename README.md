@@ -23,6 +23,7 @@ I lead the projects, write the code and ship the AI. Over 4 years running operat
 
 ### Open source
 
+- **[route-optimizer](https://github.com/toureabdoul2050-alt/route-optimizer)** – delivery route planning for a small fleet: capacity-aware assignment, nearest neighbour and 2-opt. 30% fewer km than file order on a Québec City sample.
 - **[agentverse](https://github.com/toureabdoul2050-alt/agentverse)** – browser simulation of a small company run by six AI agents. [Live demo](https://toureabdoul2050-alt.github.io/agentverse/)
 - **[ai-ceo-agents](https://github.com/toureabdoul2050-alt/ai-ceo-agents)** – Analyst, CEO and Operator agents that turn weekly business numbers into a decision and a plan, with a JSON memory of past decisions.
 - **[personal-ai-assistant](https://github.com/toureabdoul2050-alt/personal-ai-assistant)** – local assistant on Ollama with long-term memory and a small HTTP API.
